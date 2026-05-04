@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUNDAR L | Video Editor Portfolio</title>
+  <meta name="description" content="SUNDAR L - Creative Video Editor | CapCut Expert | Cinematic & Content Creation Edits | IT 2nd Year, Dindigul" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-text">LOADING</div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SL</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">Hire Me</div>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" class="mob-link">Home</a>
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#works" class="mob-link">Works</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Projects
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line">SUNDAR</span>
+        <span class="title-line gradient-text">L</span>
+      </h1>
+
+      <div class="hero-role">
+        <span class="role-text" id="roleText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-desc">
+        Crafting cinematic stories through frames, transitions, and emotions. 
+        Turning raw footage into visual masterpieces.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#works" class="btn-primary">
+          <span>View My Works</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">50+</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Years Editing</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Passion</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="profile-3d-wrapper">
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+        <div class="orbit-ring ring-3"></div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+        <div class="profile-card">
+          <div class="profile-img-wrapper">
+            <img src="https://i.ibb.co/Qv1xSkh6/ab4fbc2e-8be2-4217-b885-5ac5d7e56824.jpg" alt="Sundar L" class="profile-img" />
+            <div class="profile-glow"></div>
+          </div>
+          <div class="profile-tag">
+            <span>🎬 Video Editor</span>
+          </div>
+        </div>
+        <div class="floating-badge badge-capcut">CapCut Pro</div>
+        <div class="floating-badge badge-cinematic">Cinematic</div>
+        <div class="floating-badge badge-content">Content Creator</div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-arrow"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <div class="section-tag">WHO I AM</div>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card glass-card">
+        <div class="card-icon">🎓</div>
+        <h3>Education</h3>
+        <p>IT 2nd Year Student</p>
+        <span class="card-sub">Dindigul, Tamil Nadu</span>
+      </div>
+      <div class="about-card glass-card">
+        <div class="card-icon">🎬</div>
+        <h3>Specialty</h3>
+        <p>Cinematic Video Editing</p>
+        <span class="card-sub">Story-Driven Content</span>
+      </div>
+      <div class="about-card glass-card">
+        <div class="card-icon">🛠️</div>
+        <h3>Primary Tool</h3>
+        <p>CapCut PC Edition</p>
+        <span class="card-sub">All Effects & Edits</span>
+      </div>
+      <div class="about-card glass-card">
+        <div class="card-icon">🌟</div>
+        <h3>Focus</h3>
+        <p>Content Creator Edits</p>
+        <span class="card-sub">Viral-Ready Videos</span>
+      </div>
+    </div>
+
+    <div class="about-story glass-card">
+      <div class="story-left">
+        <h3>My Story</h3>
+        <p>I'm <strong>Sundar L</strong>, a passionate video editor from Dindigul, Tamil Nadu. As a 2nd year IT student, I blend my technical knowledge with creative vision to produce stunning video content.</p>
+        <p>My journey started with a curiosity for how videos are made — those cinematic cuts, smooth transitions, and emotional storytelling. Today, I specialize in creating content that resonates and captivates audiences.</p>
+        <div class="story-tags">
+          <span class="tag">Cinematic Cuts</span>
+          <span class="tag">Color Grading</span>
+          <span class="tag">Motion Effects</span>
+          <span class="tag">Transitions</span>
+          <span class="tag">Storytelling</span>
+        </div>
+      </div>
+      <div class="story-right">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>Started Video Editing</h4>
+              <p>Discovered CapCut and fell in love with video creation</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>Mastered CapCut PC</h4>
+              <p>Learned all effects, transitions, and advanced edits</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>Cinematic Style</h4>
+              <p>Developed a unique cinematic editing signature</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-content">
+              <h4>Now</h4>
+              <p>Creating impactful content for creators & brands</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <div class="section-tag">WHAT I DO</div>
+      <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card glass-card" data-skill="95">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">✂️</div>
+        </div>
+        <h3>CapCut PC</h3>
+        <p>Expert in all CapCut PC features — effects, keyframes, chroma key, multi-layer editing, and advanced exports.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          <span>95%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="90">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">🎥</div>
+        </div>
+        <h3>Cinematic Editing</h3>
+        <p>Film-style storytelling with dramatic color grades, slow-motion effects, and Hollywood-inspired sequences.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span>90%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="92">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">📱</div>
+        </div>
+        <h3>Content Creator Edits</h3>
+        <p>Trending reels, YouTube edits, fast-paced cuts, beat-synced transitions — optimized for virality.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          <span>92%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="88">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">🎨</div>
+        </div>
+        <h3>Color Grading</h3>
+        <p>Cinematic color tones, LUT application, mood-based color stories that set the perfect visual atmosphere.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span>88%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="85">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">✨</div>
+        </div>
+        <h3>Visual Effects</h3>
+        <p>Particle effects, glitch transitions, text animations, and motion graphics for enhanced visual impact.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span>85%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="87">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">🎵</div>
+        </div>
+        <h3>Audio Sync</h3>
+        <p>Perfect beat-matching, sound design integration, and music-driven video pacing for high-energy content.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+          <span>87%</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card" data-skill="83">
+        <div class="skill-icon-wrap">
+          <div class="skill-icon">🎞️</div>
+        </div>
+        <h3>DaVinci Resolve</h3>
+        <p>Professional color grading using DaVinci Resolve — node-based workflows, primary & secondary corrections, and cinematic LUT creation.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+          <span>83%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works Section -->
+  <section class="works" id="works">
+    <div class="section-header">
+      <div class="section-tag">PORTFOLIO</div>
+      <h2 class="section-title">My <span class="gradient-text">Works</span></h2>
+    </div>
+
+    <div class="works-grid">
+      <a class="work-card glass-card" href="https://drive.google.com/file/d/1FnyswJcUhvVyRyiT0ABPctUrpP2PwaFa/view?usp=drive_link" target="_blank">
+        <div class="work-thumb cinematic-1">
+          <div class="work-overlay"><div class="play-btn">▶</div></div>
+        </div>
+        <div class="work-info">
+          <span class="work-type">Cinematic Edit</span>
+          <h3>Video 1</h3>
+          <p>Click to watch on Google Drive</p>
+        </div>
+      </a>
+
+      <a class="work-card glass-card" href="https://drive.google.com/file/d/1Z4kA4t0gGrUEEQ6VodaDlZyGIcZ7EMGt/view?usp=drive_link" target="_blank">
+        <div class="work-thumb content-1">
+          <div class="work-overlay"><div class="play-btn">▶</div></div>
+        </div>
+        <div class="work-info">
+          <span class="work-type">Content Edit</span>
+          <h3>Video 2</h3>
+          <p>Click to watch on Google Drive</p>
+        </div>
+      </a>
+
+      <a class="work-card glass-card" href="https://drive.google.com/file/d/1yE8eJdwHJD-MyRceBNWDfgFbEgXRIDQh/view?usp=drive_link" target="_blank">
+        <div class="work-thumb reels-1">
+          <div class="work-overlay"><div class="play-btn">▶</div></div>
+        </div>
+        <div class="work-info">
+          <span class="work-type">Cinematic Edit</span>
+          <h3>Video 3</h3>
+          <p>Click to watch on Google Drive</p>
+        </div>
+      </a>
+
+      <a class="work-card glass-card" href="https://drive.google.com/file/d/1NZhw2IKQcRlBJK3fNCMU9QiwRCKwGOk_/view?usp=drive_link" target="_blank">
+        <div class="work-thumb cinematic-2">
+          <div class="work-overlay"><div class="play-btn">▶</div></div>
+        </div>
+        <div class="work-info">
+          <span class="work-type">Cinematic Edit</span>
+          <h3>Video 4</h3>
+          <p>Click to watch on Google Drive</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="works-cta">
+      <a href="https://drive.google.com/drive/folders/1afL1YMG6ElLSxa5SG6yFOBd3WcKJf3dl" target="_blank" class="btn-primary">
+        <span>📁 View All Videos on Drive</span>
+        <div class="btn-glow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="tools">
+    <div class="section-header">
+      <div class="section-tag">ARSENAL</div>
+      <h2 class="section-title">Tools I <span class="gradient-text">Use</span></h2>
+    </div>
+    <div class="tools-track-wrapper">
+      <div class="tools-track">
+        <div class="tool-pill">🎬 CapCut PC</div>
+        <div class="tool-pill">✂️ Video Trimming</div>
+        <div class="tool-pill">🎨 Color Grading</div>
+        <div class="tool-pill">🎞️ DaVinci Resolve</div>
+        <div class="tool-pill">✨ VFX & Effects</div>
+        <div class="tool-pill">🎵 Audio Sync</div>
+        <div class="tool-pill">📽️ Motion Graphics</div>
+        <div class="tool-pill">🖼️ Keyframe Animation</div>
+        <div class="tool-pill">📱 Reel Editing</div>
+        <div class="tool-pill">🌈 LUT Grading</div>
+        <div class="tool-pill">🎬 CapCut PC</div>
+        <div class="tool-pill">✂️ Video Trimming</div>
+        <div class="tool-pill">🎨 Color Grading</div>
+        <div class="tool-pill">🎞️ DaVinci Resolve</div>
+        <div class="tool-pill">✨ VFX & Effects</div>
+        <div class="tool-pill">🎵 Audio Sync</div>
+        <div class="tool-pill">📽️ Motion Graphics</div>
+        <div class="tool-pill">🖼️ Keyframe Animation</div>
+        <div class="tool-pill">📱 Reel Editing</div>
+        <div class="tool-pill">🌈 LUT Grading</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <div class="section-tag">LET'S CONNECT</div>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-left glass-card">
+        <h3>Let's Create Something Amazing</h3>
+        <p>Have a video project in mind? Whether it's a cinematic film, a trending reel, or a content creator package — I'm here to bring your vision to life.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Dindigul, Tamil Nadu</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🎓</div>
+            <div>
+              <strong>Education</strong>
+              <span>IT 2nd Year Student</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🛠️</div>
+            <div>
+              <strong>Speciality</strong>
+              <span>CapCut PC | DaVinci Resolve | Cinematic</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="https://www.instagram.com/sundars_perspective?igsh=MTlkdzJja2xmaDJ4dg%3D%3D&utm_source=ig_contact_invite" target="_blank" class="social-btn" title="Instagram">
+            <span>📸</span> @sundars_perspective
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right glass-card">
+        <h3>Reach Me Directly</h3>
+        <p>Pick your preferred way to connect — I'll get back to you as soon as possible!</p>
+        <div class="reach-links">
+          <a href="https://wa.me/919361450556?text=Hi%20Sundar!%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20a%20video%20editing%20project." target="_blank" class="reach-btn whatsapp">
+            <span class="reach-icon">💬</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <small>+91 93614 50556 — fastest response</small>
+            </div>
+            <span class="reach-arrow">→</span>
+          </a>
+          <a href="mailto:cinematicsundar4444@gmail.com?subject=Video%20Editing%20Project%20Enquiry&body=Hi%20Sundar%2C%0A%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.%0A%0AProject%20type%3A%20%0ADetails%3A%20" class="reach-btn email">
+            <span class="reach-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <small>cinematicsundar4444@gmail.com</small>
+            </div>
+            <span class="reach-arrow">→</span>
+          </a>
+          <a href="https://www.instagram.com/sundars_perspective?igsh=MTlkdzJja2xmaDJ4dg%3D%3D&utm_source=ig_contact_invite" target="_blank" class="reach-btn instagram">
+            <span class="reach-icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <small>@sundars_perspective</small>
+            </div>
+            <span class="reach-arrow">→</span>
+          </a>
+          <a href="https://drive.google.com/drive/folders/1afL1YMG6ElLSxa5SG6yFOBd3WcKJf3dl" target="_blank" class="reach-btn drive">
+            <span class="reach-icon">📁</span>
+            <div>
+              <strong>Google Drive</strong>
+              <small>Watch all my edited videos</small>
+            </div>
+            <span class="reach-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">SL</div>
+      <p>© 2025 Sundar L. Crafted with ❤️ & Creativity</p>
+      <p class="footer-sub">Video Editor | CapCut Expert | Dindigul, TN</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
